@@ -4,13 +4,12 @@ version = "0.6.0"
 description = "Convert, merge, browse, query, and export Legacy Family Tree 9 databases"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "GPL-2.0-only"
+license = "0BSD"
 authors = [{ name = "Isaiah Pettingill" }]
 keywords = ["genealogy", "legacy-family-tree", "mdb", "gedcom", "sqlite"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
-  "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
   "Programming Language :: Python :: 3",
   "Topic :: Database",
   "Topic :: Sociology :: Genealogy",

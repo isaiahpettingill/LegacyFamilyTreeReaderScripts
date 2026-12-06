@@ -8,6 +8,12 @@ export GEDCOM 5.5.1 or Excel workbooks.
 The project is alpha software. Keep backups of every original database and
 verify important results against the source application when possible.
 
+## License
+
+Project code is available under the [BSD Zero Clause License (0BSD)](LICENSE).
+Third-party software retains its own licenses. See the
+[third-party notices](THIRD_PARTY_NOTICES.md) for details.
+
 ## Requirements
 
 - Python 3.11 or newer
