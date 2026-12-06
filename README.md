@@ -99,6 +99,13 @@ genealogy work. Never use the historical `FDB HDB OUTPUT` ordering: opening a
 source path as SQLite output could damage it, and HDB data should not be
 combined with family records.
 
+## Local AI Review
+
+Run a separate local pipeline for duplicate review, note attribution, entity
+extraction, and a searchable genealogy database. It supports native use or a
+Podman/Docker build with mdbtools included, plus an optional DuckDB analytics
+snapshot. See the [local AI pipeline guide](deploy/ai/README.md).
+
 ## Query Data
 
 Commands print JSON. Use the numeric dataset ID reported by `datasets`; person
@@ -166,7 +173,7 @@ given-name/surname matches rank ahead of alternate-name matches. Person pages
 have persistent `/dataset/DATASET/person/PERSON` routes and an interactive
 ancestor or descendant pedigree with generation, zoom, pan, and recenter
 controls. The dedicated **Full tree** tab at `/full-tree` is a horizontal
-ancestor view rooted at Douglas and Martha Patten. Spouses sit side by side as a
+ancestor view rooted at the selected starting couple. Spouses sit side by side as a
 couple, children and other spouses are available in dropdowns on each couple,
 and every person with recorded parents can be expanded to follow their line.
 The Older/Newer controls page through earlier generations, and the canvas drags

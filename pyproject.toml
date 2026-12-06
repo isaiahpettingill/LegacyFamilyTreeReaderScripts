@@ -21,6 +21,10 @@ dependencies = [
     "uvicorn>=0.52.3",
 ]
 
+[project.optional-dependencies]
+ai = ["numpy>=1.26", "onnxruntime>=1.19", "rapidfuzz>=3", "tokenizers>=0.20"]
+warehouse = ["duckdb>=1.2", "pyarrow>=17"]
+
 [project.urls]
 Homepage = "https://github.com/isaiahpettingill/LegacyFamilyTreeReaderScripts"
 Repository = "https://github.com/isaiahpettingill/LegacyFamilyTreeReaderScripts"
@@ -29,6 +33,7 @@ Issues = "https://github.com/isaiahpettingill/LegacyFamilyTreeReaderScripts/issu
 [project.scripts]
 legacy-family-tree = "legacy_family_tree_reader.cli:main"
 mdb2sqlite = "legacy_family_tree_reader.cli:mdb2sqlite_main"
+legacy-family-tree-ai = "legacy_family_tree_reader.ai.cli:main"
 
 [build-system]
 requires = ["hatchling"]
